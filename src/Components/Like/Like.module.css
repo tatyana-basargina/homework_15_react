@@ -1,0 +1,10 @@
+.like{
+    display: flex;
+}
+
+.likeButton{
+    margin-left: 10px;
+}
+.dislikeButton{
+    margin-left: 10px;
+}
